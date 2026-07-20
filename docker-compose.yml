@@ -1,0 +1,10 @@
+services:
+  ui-test:
+    build: .
+    environment:
+      ENV: test
+      CI: "true"
+      AGENT_RUNTIME: local
+    volumes:
+      - ./reports:/app/reports
+      - ./test-results:/app/test-results

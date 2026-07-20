@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>Playwright 企业级 UI 自动化演示</title>
+  <style>
+    body { font-family: sans-serif; max-width: 420px; margin: 48px auto; }
+    label { display: block; margin: 12px 0; }
+    input, button { width: 100%; padding: 8px; box-sizing: border-box; }
+    #message { margin-top: 16px; color: #0a7; }
+  </style>
+</head>
+<body>
+  <h1>登录</h1>
+  <label>账号 <input data-testid="username" autocomplete="username" /></label>
+  <label>密码 <input data-testid="password" type="password" autocomplete="current-password" /></label>
+  <button data-testid="login-button" type="button">登录</button>
+  <p data-testid="message" role="status"></p>
+  <script>
+    document.querySelector('[data-testid="login-button"]').addEventListener('click', () => {
+      const username = document.querySelector('[data-testid="username"]').value;
+      const password = document.querySelector('[data-testid="password"]').value;
+      document.querySelector('[data-testid="message"]').textContent =
+        username === 'admin' && password === 'Playwright123!'
+          ? '登录成功'
+          : '账号或密码错误';
+    });
+  </script>
+</body>
+</html>

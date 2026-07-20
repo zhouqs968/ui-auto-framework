@@ -1,0 +1,33 @@
+- elementId: login.username
+  page: login
+  description: 登录账号输入框
+  status: formal
+  strategies:
+    - type: testid
+      value: username
+    - type: css
+      value: input[name="username"]
+
+- elementId: login.password
+  page: login
+  description: 登录密码输入框
+  status: formal
+  strategies:
+    - type: testid
+      value: password
+
+- elementId: login.submit
+  page: login
+  description: 登录按钮
+  status: formal
+  strategies:
+    - type: testid
+      value: login-button
+
+- elementId: login.message
+  page: login
+  description: 登录提示信息
+  status: formal
+  strategies:
+    - type: testid
+      value: message

@@ -1,0 +1,10 @@
+skillId: ui.click
+version: 1.0.0
+description: 点击元素
+inputs:
+  elementId:
+    type: string
+    required: true
+outputs:
+  status:
+    type: string

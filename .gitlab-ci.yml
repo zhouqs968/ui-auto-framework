@@ -1,0 +1,11 @@
+ui-test:
+  image: mcr.microsoft.com/playwright:v1.61.1-noble
+  stage: test
+  script:
+    - npm ci
+    - ENV=test npm test
+  artifacts:
+    when: always
+    paths:
+      - reports/
+      - test-results/

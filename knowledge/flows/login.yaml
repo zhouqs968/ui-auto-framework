@@ -1,0 +1,10 @@
+- id: login-flow
+  name: 标准登录
+  steps:
+    - open: /
+    - fill: login.username
+    - fill: login.password
+    - click: login.submit
+  asserts:
+    - element: login.message
+      expect: 登录成功

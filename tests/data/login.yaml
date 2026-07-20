@@ -1,0 +1,6 @@
+valid:
+  username: admin
+  password: Playwright123!
+invalid:
+  username: admin
+  password: wrong-password

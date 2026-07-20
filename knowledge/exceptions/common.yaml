@@ -1,0 +1,15 @@
+- id: heal-network-timeout
+  errorPattern: Timeout.*networkidle
+  actions:
+    - wait_network_idle
+    - retry_step
+  maxRetries: 2
+  status: formal
+
+- id: heal-modal-block
+  errorPattern: .*intercepts pointer events.*
+  actions:
+    - close_known_modal
+    - retry_step
+  maxRetries: 1
+  status: formal

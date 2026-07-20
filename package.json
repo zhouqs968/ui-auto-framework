@@ -1,0 +1,35 @@
+{
+  "name": "ui-auto-framework",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "smoke": "playwright test --grep @smoke",
+    "regression": "playwright test --grep @regression",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "skill": "tsx src/cli/run-skill.ts",
+    "agent:plan": "tsx src/agent/generate-plan.ts",
+    "agent:run": "tsx src/agent/run-with-cursor.ts",
+    "record": "playwright codegen",
+    "recordings:to-skills": "tsx scripts/recording-to-skills.ts",
+    "report": "allure generate reports/allure-results -o reports/allure-report --clean",
+    "report:open": "allure open reports/allure-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cursor/sdk": "latest",
+    "@playwright/test": "1.61.1",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.10.2",
+    "allure-commandline": "^2.34.0",
+    "allure-playwright": "^3.2.2",
+    "dotenv": "^16.4.7",
+    "js-yaml": "^4.1.0",
+    "pino": "^9.6.0",
+    "serve": "^14.2.4",
+    "tsx": "^4.19.2",
+    "typescript": "5.9.3",
+    "zod": "^3.24.1"
+  }
+}
