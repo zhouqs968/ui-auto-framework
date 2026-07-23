@@ -1,0 +1,6 @@
+skillId: ui.dialog.openByButton
+version: 1.0.0
+description: 通过按钮打开弹窗
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

@@ -1,0 +1,6 @@
+skillId: ui.drawer.confirm
+version: 1.0.0
+description: 确认可见抽屉
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

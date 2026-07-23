@@ -1,0 +1,6 @@
+skillId: ui.switch.set
+version: 1.0.0
+description: 设置开关状态
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

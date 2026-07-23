@@ -1,0 +1,6 @@
+skillId: ui.nav.goto
+version: 1.0.0
+description: 打开指定 URL
+status: formal
+source: ith-qd
+impl: src/skills/ith-qd/ui-skills.ts

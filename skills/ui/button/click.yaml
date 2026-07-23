@@ -1,0 +1,6 @@
+skillId: ui.button.click
+version: 1.0.0
+description: 点击按钮（可等待弹窗/抽屉）
+status: staging
+source: ith-qd
+impl: src/skills/ith-qd/ui-skills.ts

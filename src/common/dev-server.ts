@@ -13,6 +13,10 @@ async function isServerUp(): Promise<boolean> {
 }
 
 export async function ensureDevServer(): Promise<void> {
+  const base = settings.baseURL || '';
+  if (!/^https?:\/\/(localhost|127\.0\.0\.1)(:|\/|$)/i.test(base)) {
+    return;
+  }
   if (await isServerUp()) return;
 
   serverProcess = spawn(

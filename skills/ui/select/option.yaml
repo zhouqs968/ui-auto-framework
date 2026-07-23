@@ -1,0 +1,6 @@
+skillId: ui.select.option
+version: 1.0.0
+description: 按标签选择下拉项
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

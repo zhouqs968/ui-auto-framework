@@ -1,0 +1,6 @@
+skillId: ui.table.wait
+version: 1.0.0
+description: 等待表格可见
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

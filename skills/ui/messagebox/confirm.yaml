@@ -1,0 +1,6 @@
+skillId: ui.messagebox.confirm
+version: 1.0.0
+description: 确认 MessageBox
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

@@ -1,0 +1,6 @@
+skillId: ui.sso.platform.enter
+version: 1.0.0
+description: 选择平台并进入系统
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

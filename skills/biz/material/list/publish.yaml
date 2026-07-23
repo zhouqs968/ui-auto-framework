@@ -1,0 +1,6 @@
+skillId: biz.material.list.publish
+version: 1.0.0
+description: 发布物料
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

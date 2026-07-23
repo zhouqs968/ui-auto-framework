@@ -1,0 +1,639 @@
+{
+  "dump": {
+    "hasStore": true,
+    "storeKeys": [
+      "app",
+      "captcha",
+      "cartInfor",
+      "errorLog",
+      "permission",
+      "settings",
+      "sysParam",
+      "tagsView",
+      "user"
+    ],
+    "material": {
+      "name": "物料管理",
+      "path": "/material",
+      "children": [
+        {
+          "name": "物料工作台",
+          "path": "productwork",
+          "children": [
+            {
+              "name": "物料工作台",
+              "path": "/material/workload",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "物料设置",
+          "path": "/material/manage",
+          "children": [
+            {
+              "name": "物料分类",
+              "path": "/material/manage/classify",
+              "children": []
+            },
+            {
+              "name": "物料准入",
+              "path": "/material/manage/admittance",
+              "children": [
+                {
+                  "name": "准入审批",
+                  "path": "/material/manage/admittance/add",
+                  "children": []
+                },
+                {
+                  "name": "查看物料准入",
+                  "path": "/material/manage/admittance/detail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "样品申请单列表",
+              "path": "/material/sample/manage/list",
+              "children": [
+                {
+                  "name": "新增样品申请单",
+                  "path": "/material/sample/manage/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑样品申请单",
+                  "path": "/material/sample/manage/edit",
+                  "children": []
+                },
+                {
+                  "name": "查看样品申请单",
+                  "path": "/material/sample/manage/detail",
+                  "children": []
+                },
+                {
+                  "name": "确认收货",
+                  "path": "/material/sample/manage/receipt",
+                  "children": []
+                },
+                {
+                  "name": "代免费送样",
+                  "path": "/material/sample/manage/sendProxy",
+                  "children": []
+                },
+                {
+                  "name": "代报价送样",
+                  "path": "/material/sample/manage/quoteProxy",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "样品检测单列表",
+              "path": "/material/sample/inspection/list",
+              "children": [
+                {
+                  "name": "创建样品检测单",
+                  "path": "/material/sample/inspection/add",
+                  "children": []
+                },
+                {
+                  "name": "查看样品检测单",
+                  "path": "/material/sample/inspection/detail",
+                  "children": []
+                },
+                {
+                  "name": "录入检测结果",
+                  "path": "/material/sample/inspection/resultAdd",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "分类负责人设置",
+              "path": "/material/manage/productclassquerylist",
+              "children": []
+            },
+            {
+              "name": "计量单位列表",
+              "path": "/material/manage/itemUnitSetting",
+              "children": [
+                {
+                  "name": "添加计量单位",
+                  "path": "/material/manage/itemUnitSetting/add",
+                  "children": []
+                },
+                {
+                  "name": "修改计量单位",
+                  "path": "/material/manage/itemUnitSetting/edit",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "物料负责人设置",
+              "path": "/material/manage/materialOwnerList",
+              "children": [
+                {
+                  "name": "添加物料负责人",
+                  "path": "/material/manage/materialOwnerList/add",
+                  "children": []
+                },
+                {
+                  "name": "修改负责人",
+                  "path": "/material/manage/materialOwnerList/edit",
+                  "children": []
+                },
+                {
+                  "name": "查看物料明细",
+                  "path": "/material/manage/materialOwnerList/detail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "供货查询",
+              "path": "/material/manage/supplyQuery",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "物料维护",
+          "path": "/materialMaintenance",
+          "children": [
+            {
+              "name": "发布物料",
+              "path": "/material/manage/manage/add",
+              "children": []
+            },
+            {
+              "name": "物料列表",
+              "path": "/material/manage/manage/list",
+              "children": [
+                {
+                  "name": "物料详情",
+                  "path": "/material/manage/manage/details",
+                  "children": []
+                },
+                {
+                  "name": "物料编辑",
+                  "path": "/material/manage/manage/edit",
+                  "children": []
+                },
+                {
+                  "name": "物料关联清单",
+                  "path": "/material/manage/manage/about",
+                  "children": []
+                },
+                {
+                  "name": "分类采购员设置",
+                  "path": "/material/manage/categoryBuyer",
+                  "children": []
+                },
+                {
+                  "name": "物料批量审批",
+                  "path": "/material/manage/manage/bpmDetail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "供应商份额管理",
+              "path": "/material/price/sourceList",
+              "children": [
+                {
+                  "name": "添加供应商份额",
+                  "path": "/material/price/sourceList/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑供应商份额",
+                  "path": "/material/price/sourceList/edit",
+                  "children": []
+                },
+                {
+                  "name": "查看供应商份额",
+                  "path": "/material/price/sourceList/detail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "PCN物料变更",
+              "path": "/material/manage/change/list",
+              "children": [
+                {
+                  "name": "发起变更",
+                  "path": "/material/manage/change/add",
+                  "children": []
+                },
+                {
+                  "name": "变更详细",
+                  "path": "/material/manage/change/detail",
+                  "children": []
+                },
+                {
+                  "name": "物料变更确认",
+                  "path": "/material/manage/change/audit",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "图纸发放记录",
+              "path": "/material/manage/blueprint",
+              "children": [
+                {
+                  "name": "签收信息",
+                  "path": "/material/manage/blueprint/signInfo",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "图纸版本管理",
+              "path": "/material/manage/drawingVersion/list",
+              "children": [
+                {
+                  "name": "添加图纸",
+                  "path": "/material/manage/drawingVersion/add",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "附件类型",
+              "path": "/material/manage/fileType",
+              "children": []
+            },
+            {
+              "name": "附件更新记录",
+              "path": "/material/manage/fileUpdateRecord",
+              "children": [
+                {
+                  "name": "附件更新详细",
+                  "path": "/material/manage/fileUpdateRecord/detail",
+                  "children": []
+                },
+                {
+                  "name": "附件更新审核",
+                  "path": "/material/manage/fileUpdateRecord/audit",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "物料附件预警",
+              "path": "/material/manage/fileWarning",
+              "children": []
+            },
+            {
+              "name": "检验设置管理记录",
+              "path": "/material/manage/inspectionSet",
+              "children": [
+                {
+                  "name": "设置检验",
+                  "path": "/material/manage/inspectionSet/add",
+                  "children": []
+                },
+                {
+                  "name": "检验设置修改",
+                  "path": "/material/manage/inspectionSet/edit",
+                  "children": []
+                },
+                {
+                  "name": "检验设置信息",
+                  "path": "/material/manage/inspectionSet/detail",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "物料价格",
+          "path": "/price",
+          "children": [
+            {
+              "name": "价目表",
+              "path": "/material/price/priceList/list",
+              "children": [
+                {
+                  "name": "编辑价目表",
+                  "path": "/material/price/priceList/edit",
+                  "children": []
+                },
+                {
+                  "name": "新增价目表",
+                  "path": "/material/price/priceList/add",
+                  "children": []
+                },
+                {
+                  "name": "价目表详细",
+                  "path": "/material/price/priceList/detail",
+                  "children": []
+                },
+                {
+                  "name": "修改价格详细",
+                  "path": "/material/price/priceList/editPriceDetail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "报价记录",
+              "path": "/material/price/quotationRecord",
+              "children": []
+            },
+            {
+              "name": "分配比例维护",
+              "path": "/material/price/distributionratiolist",
+              "children": []
+            },
+            {
+              "name": "历史价格",
+              "path": "/material/price/priceHistory",
+              "children": [
+                {
+                  "name": "查看历史交易价格",
+                  "path": "/material/price/priceHistory/historyDetailReport",
+                  "children": []
+                },
+                {
+                  "name": "查看历史趋势",
+                  "path": "/material/price/priceHistory/historyDetail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "价格预警",
+              "path": "/material/price/priceWarning",
+              "children": []
+            },
+            {
+              "name": "调价工具",
+              "path": "/material/price/priceAdjustment",
+              "children": []
+            },
+            {
+              "name": "调价模板",
+              "path": "/material/price/priceAdjustmentTemplate/list",
+              "children": [
+                {
+                  "name": "新增调价模板",
+                  "path": "/material/price/priceAdjustmentTemplate/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑调价模板",
+                  "path": "/material/price/priceAdjustmentTemplate/edit",
+                  "children": []
+                },
+                {
+                  "name": "调价模板详情",
+                  "path": "/material/price/priceAdjustmentTemplate/detail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "原材料价格清单",
+              "path": "/material/price/purchasePriceRawMaterials/list",
+              "children": [
+                {
+                  "name": "添加原材料价格",
+                  "path": "/material/price/purchasePriceRawMaterials/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑原材料价格",
+                  "path": "/material/price/purchasePriceRawMaterials/edit",
+                  "children": []
+                },
+                {
+                  "name": "原材料价格详情",
+                  "path": "/material/price/purchasePriceRawMaterials/detail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "零件调价记录",
+              "path": "/material/price/priceAdjustmentRecord/list",
+              "children": [
+                {
+                  "name": "零件调价记录详情",
+                  "path": "/material/price/priceAdjustmentRecord/detail",
+                  "children": []
+                },
+                {
+                  "name": "零件调价记录确认",
+                  "path": "/material/price/priceAdjustmentRecord/confirm",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "市场价格管理",
+          "path": "/market",
+          "children": [
+            {
+              "name": "市场价格库",
+              "path": "/material/marketPrice/list",
+              "children": []
+            },
+            {
+              "name": "市场价格分析",
+              "path": "/material/marketpriceanalysis/list",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "APQP管理",
+          "path": "/worstSupplier",
+          "children": [
+            {
+              "name": "APQP列表",
+              "path": "/worstSupplier/purchase/advancedProduct",
+              "children": [
+                {
+                  "name": "APQP新增",
+                  "path": "/worstSupplier/purchase/advancedProduct/add",
+                  "children": []
+                },
+                {
+                  "name": "APQP编辑",
+                  "path": "/worstSupplier/purchase/advancedProduct/edit",
+                  "children": []
+                },
+                {
+                  "name": "APQP详情",
+                  "path": "/worstSupplier/purchase/advancedProduct/detail",
+                  "children": []
+                },
+                {
+                  "name": "上传封面",
+                  "path": "/worstSupplier/purchase/advancedProduct/uploadCover",
+                  "children": []
+                },
+                {
+                  "name": "上传资料",
+                  "path": "/worstSupplier/purchase/advancedProduct/uploadDoc",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "PPAP列表",
+              "path": "/worstSupplier/purchase/PPAP",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "成本管理",
+          "path": "/cost",
+          "children": [
+            {
+              "name": "成本基础数据",
+              "path": "/material/cost/costbasic",
+              "children": [
+                {
+                  "name": "新增成本基础数据-物料",
+                  "path": "/material/cost/costbasic/material/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑成本基础数据-物料",
+                  "path": "/material/cost/costbasic/material/edit",
+                  "children": []
+                },
+                {
+                  "name": "成本基础数据-物料",
+                  "path": "/material/cost/costbasic/material/detail",
+                  "children": []
+                },
+                {
+                  "name": "新增成本基础数据-机器吨位",
+                  "path": "/material/cost/costbasic/machine/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑成本基础数据-机器吨位",
+                  "path": "/material/cost/costbasic/machine/edit",
+                  "children": []
+                },
+                {
+                  "name": "成本基础数据-机器吨位",
+                  "path": "/material/cost/costbasic/machine/detail",
+                  "children": []
+                },
+                {
+                  "name": "新增成本基础数据-BOM",
+                  "path": "/material/cost/costbasic/bom/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑成本基础数据-BOM",
+                  "path": "/material/cost/costbasic/bom/edit",
+                  "children": []
+                },
+                {
+                  "name": "成本基础数据-BOM",
+                  "path": "/material/cost/costbasic/bom/detail",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "成本测算模板库",
+              "path": "/material/cost/costcalcTemplate",
+              "children": [
+                {
+                  "name": "新增成本测算模板",
+                  "path": "/material/cost/costcalcTemplate/add",
+                  "children": []
+                },
+                {
+                  "name": "编辑成本测算模板",
+                  "path": "/material/cost/costcalcTemplate/edit",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "name": "成本测算列表",
+              "path": "/material/cost/costcalc",
+              "children": [
+                {
+                  "name": "新增成本测算",
+                  "path": "/material/cost/costcalc/add",
+                  "children": []
+                },
+                {
+                  "name": "成本测算详细",
+                  "path": "/material/cost/costcalc/detail",
+                  "children": []
+                },
+                {
+                  "name": "编辑成本测算",
+                  "path": "/material/cost/costcalc/edit",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "allTop": [
+      "",
+      "itonghui",
+      "",
+      "",
+      "场景",
+      "供应商评分结果统计表",
+      "热力点击图",
+      "",
+      "",
+      "",
+      "工作台",
+      "Ai报表",
+      "废弃路由",
+      "系统设置",
+      "物料管理",
+      "供应商管理",
+      "采购需求",
+      "招标管理",
+      "电子竞价",
+      "询比价管理",
+      "内采商城",
+      "合同管理",
+      "订单管理",
+      "仓储管理",
+      "财务管理",
+      "资产管理",
+      "质量管理",
+      "电子竞拍",
+      "统计报表",
+      "项目管理",
+      "模具管理",
+      "委外管理",
+      "AI",
+      "Hidden"
+    ],
+    "dom": [],
+    "url": "http://purchase.ith-test.srmcloud.com/purchaseview/material/manage/manage/list"
+  },
+  "nested": {
+    "err": "no root"
+  },
+  "openAll": {
+    "err": "no"
+  }
+}

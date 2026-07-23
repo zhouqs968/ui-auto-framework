@@ -1,0 +1,56 @@
+---
+description: UI/流程执行成功后，将经验沉淀到知识库并优化技能
+alwaysApply: true
+---
+
+# 执行成功后：知识库 + 技能沉淀
+
+## 触发条件
+
+以下任一成立且**有运行证据**（exit 0、toast、URL、日志关键字）时，**主动**做沉淀，勿等用户二次要求：
+
+- `npm run verify:*` / `npx tsx scripts/verify-*.ts` 跑通
+- `npm run skill` 或 Plan 多步在同会话验证通过
+- 按 `knowledge/flows/` 手工/自动化完成一条业务流
+
+## 必做（按优先级）
+
+1. **pitfalls** → `.cursor/skills/ith-qd-playwright-skills/pitfalls.md`  
+   只写新踩坑：现象 → 根因 → 解法（含选择器/Vue 兜底/等待策略）
+
+2. **技能** → 按需更新  
+   - `ith-qd-playwright-skills/SKILL.md`：新 verify 命令、阶段表、样例 ID  
+   - `execute-ui-skill/SKILL.md`：命令与失败对照  
+   - `add-ith-qd-skill/SKILL.md`：checklist 引用  
+   - `catalog.md`：新 verify 或 skillId
+
+3. **知识库** → `knowledge/flows/`  
+   - 补/改对应流程 md：路由、账号、步骤、断言、已验证样例  
+   - 长流程可独立 md 并在 `流程路径手册.md` 加链接  
+   - 不写 README/使用说明
+
+4. **可复用脚本** → 稳定后保留 `scripts/verify-*.ts`，并在 `package.json` 增加 `verify:*`（若用户未禁止扩 scope）
+
+## 不写
+
+- 重复已有 pitfalls/流程正文  
+- 无证据的「已验证」  
+- 与用户任务无关的重构
+
+## 沉淀模板（知识库条目）
+
+```markdown
+## 自动化（已验证）
+命令：`npm run verify:xxx`
+样例：{名称/编号}
+路由：{完整 path}
+断言：{toast + URL}
+踩坑：见 pitfalls §N
+```
+
+## 示例（本项目）
+
+| 场景 | 沉淀位置 |
+|------|----------|
+| 邀请竞价全流程 | `knowledge/flows/.../邀请竞价全流程.md` + `verify:auction-invite-full` |
+| 我的审批首条同意 | pitfalls §BPM；路由 `/workbench/message/examine?examineTab=listexetasks`；`DialogBpmApprove` + force 提交 |

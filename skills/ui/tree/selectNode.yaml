@@ -1,0 +1,6 @@
+skillId: ui.tree.selectNode
+version: 1.0.0
+description: 选择树节点
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

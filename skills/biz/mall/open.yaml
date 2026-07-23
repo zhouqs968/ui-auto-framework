@@ -1,0 +1,6 @@
+skillId: biz.mall.open
+version: 1.0.0
+description: 进入商城首页
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

@@ -1,0 +1,6 @@
+skillId: biz.order.row.receive
+version: 1.0.0
+description: 确认收货
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

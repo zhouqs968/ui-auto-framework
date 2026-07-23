@@ -1,0 +1,6 @@
+skillId: ui.table.batchAction
+version: 1.0.0
+description: 工具栏批量操作
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

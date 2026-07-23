@@ -1,0 +1,6 @@
+skillId: biz.order.row.detail
+version: 1.0.0
+description: 打开订单详情
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

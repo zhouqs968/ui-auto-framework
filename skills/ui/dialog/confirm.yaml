@@ -1,0 +1,6 @@
+skillId: ui.dialog.confirm
+version: 1.0.0
+description: 确认可见弹窗
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

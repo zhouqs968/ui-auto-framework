@@ -1,0 +1,6 @@
+skillId: ui.radio.select
+version: 1.0.0
+description: 按标签选择单选项
+status: staging
+source: ith-qd
+impl: src/skills/ith-qd/ui-skills.ts

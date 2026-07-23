@@ -1,0 +1,6 @@
+skillId: biz.contract.tabs.filter
+version: 1.0.0
+description: 切换合同状态 Tab
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

@@ -1,0 +1,273 @@
+# ITH QD Skills Catalog (generated from D:\th\code\ith-qd source scan)
+# Stack: Vue2 + Element UI + th-* components. No data-testid in app source.
+# Prefer: role+name / placeholder / stable id, then scoped .el-* fallback.
+
+source_root: D:/th/code/ith-qd
+apps:
+  - name: ith-sso
+    port: 3100
+    base: /ssoview
+  - name: ith-admin
+    port: 3000
+    base: /adminview
+  - name: ith-purchase
+    port: 3200
+    base: /purchaseview
+
+skills:
+  - skillId: ui.sso.login.password
+    version: 1.0.0
+    group: ui.auth
+    inputs: [username, password, baseUrl?]
+  - skillId: ui.sso.login.sms
+    version: 1.0.0
+    group: ui.auth
+    inputs: [phone, code]
+  - skillId: ui.sso.login.tab
+    version: 1.0.0
+    group: ui.auth
+    inputs: [tabLabel]
+  - skillId: ui.sso.platform.enter
+    version: 1.0.0
+    group: ui.auth
+    inputs: [platformName?]
+  - skillId: ui.sso.organization.select
+    version: 1.0.0
+    group: ui.auth
+    inputs: [orgName]
+  - skillId: ui.sso.scene.select
+    version: 1.0.0
+    group: ui.auth
+    inputs: [sceneName]
+  - skillId: ui.admin.login.password
+    version: 1.0.0
+    group: ui.auth
+    inputs: [username, password, baseUrl?]
+  - skillId: ui.nav.goto
+    version: 1.0.0
+    group: ui.nav
+    inputs: [url|path]
+  - skillId: ui.shell.dismissOverlay
+    version: 1.0.0
+    group: ui.shell
+    inputs: []
+  - skillId: ui.cascader.select
+    version: 1.0.0
+    group: ui.form
+    inputs: [label, option]
+  - skillId: ui.wait.loading
+    version: 1.0.0
+    group: ui.shell
+    inputs: [timeout?]
+  - skillId: ui.nav.menu.click
+    version: 1.0.0
+    group: ui.nav
+    inputs: [titles[]]
+  - skillId: ui.nav.menu.search
+    version: 1.0.0
+    group: ui.nav
+    inputs: [query]
+  - skillId: ui.nav.hamburger.toggle
+    version: 1.0.0
+    group: ui.nav
+    inputs: []
+  - skillId: ui.nav.tags.click
+    version: 1.0.0
+    group: ui.nav
+    inputs: [title]
+  - skillId: ui.nav.tags.close
+    version: 1.0.0
+    group: ui.nav
+    inputs: [title]
+  - skillId: ui.nav.firstMenu.switch
+    version: 1.0.0
+    group: ui.nav
+    inputs: [name]
+  - skillId: ui.nav.org.switch
+    version: 1.0.0
+    group: ui.nav
+    inputs: [orgName]
+  - skillId: ui.tabs.select
+    version: 1.0.0
+    group: ui.list
+    inputs: [tabName]
+  - skillId: ui.search.click
+    version: 1.0.0
+    group: ui.list
+    inputs: []
+  - skillId: ui.search.reset
+    version: 1.0.0
+    group: ui.list
+    inputs: []
+  - skillId: ui.search.fillField
+    version: 1.0.0
+    group: ui.list
+    inputs: [label, value]
+  - skillId: ui.select.option
+    version: 1.0.0
+    group: ui.form
+    inputs: [label, option]
+  - skillId: ui.radio.select
+    version: 1.0.0
+    group: ui.form
+    inputs: [label, option]
+  - skillId: ui.button.click
+    version: 1.0.0
+    group: ui.shell
+    inputs: [name, wait?]
+  - skillId: ui.datepicker.set
+    version: 1.0.0
+    group: ui.form
+    inputs: [label, value]
+  - skillId: ui.table.wait
+    version: 1.0.0
+    group: ui.table
+    inputs: []
+  - skillId: ui.table.row.clickAction
+    version: 1.0.0
+    group: ui.table
+    inputs: [rowText, action]
+  - skillId: ui.table.row.select
+    version: 1.0.0
+    group: ui.table
+    inputs: [rowText]
+  - skillId: ui.table.batchAction
+    version: 1.0.0
+    group: ui.table
+    inputs: [action]
+  - skillId: ui.pagination.next
+    version: 1.0.0
+    group: ui.table
+    inputs: []
+  - skillId: ui.pagination.goto
+    version: 1.0.0
+    group: ui.table
+    inputs: [page]
+  - skillId: ui.dialog.openByButton
+    version: 1.0.0
+    group: ui.dialog
+    inputs: [buttonName]
+  - skillId: ui.dialog.confirm
+    version: 1.0.0
+    group: ui.dialog
+    inputs: [btnName?]
+  - skillId: ui.dialog.cancel
+    version: 1.0.0
+    group: ui.dialog
+    inputs: []
+  - skillId: ui.drawer.confirm
+    version: 1.0.0
+    group: ui.dialog
+    inputs: [btnName?]
+  - skillId: ui.messagebox.confirm
+    version: 1.0.0
+    group: ui.dialog
+    inputs: []
+  - skillId: ui.form.fillByLabel
+    version: 1.0.0
+    group: ui.form
+    inputs: [label, value]
+  - skillId: ui.form.submit
+    version: 1.0.0
+    group: ui.form
+    inputs: [btnName?]
+  - skillId: ui.tree.selectNode
+    version: 1.0.0
+    group: ui.form
+    inputs: [nodeLabel]
+  - skillId: ui.upload.file
+    version: 1.0.0
+    group: ui.form
+    inputs: [filePath]
+  - skillId: ui.switch.set
+    version: 1.0.0
+    group: ui.form
+    inputs: [on, rowText?]
+  - skillId: ui.popover.moreAction
+    version: 1.0.0
+    group: ui.table
+    inputs: [rowText, action]
+  - skillId: ui.toast.expect
+    version: 1.0.0
+    group: ui.assert
+    inputs: [text]
+  - skillId: biz.supplier.list.openCreate
+    version: 1.0.0
+    group: biz.supplier
+    inputs: []
+  - skillId: biz.supplier.row.audit
+    version: 1.0.0
+    group: biz.supplier
+    inputs: [rowKey]
+  - skillId: biz.supplier.row.score
+    version: 1.0.0
+    group: biz.supplier
+    inputs: [rowKey]
+  - skillId: biz.order.list.create
+    version: 1.0.0
+    group: biz.order
+    inputs: []
+  - skillId: biz.order.row.confirm
+    version: 1.0.0
+    group: biz.order
+    inputs: [orderNo]
+  - skillId: biz.order.row.receive
+    version: 1.0.0
+    group: biz.order
+    inputs: [orderNo]
+  - skillId: biz.order.row.detail
+    version: 1.0.0
+    group: biz.order
+    inputs: [orderNo]
+  - skillId: biz.contract.list.create
+    version: 1.0.0
+    group: biz.contract
+    inputs: []
+  - skillId: biz.contract.tabs.filter
+    version: 1.0.0
+    group: biz.contract
+    inputs: [tabLabel]
+  - skillId: biz.contract.row.invalid
+    version: 1.0.0
+    group: biz.contract
+    inputs: [rowKey]
+  - skillId: biz.bidding.row.audit
+    version: 1.0.0
+    group: biz.bidding
+    inputs: [rowKey]
+  - skillId: biz.material.tabs.mode
+    version: 1.0.0
+    group: biz.material
+    inputs: [mode]
+  - skillId: biz.material.list.publish
+    version: 1.0.0
+    group: biz.material
+    inputs: []
+  - skillId: biz.material.list.import
+    version: 1.0.0
+    group: biz.material
+    inputs: []
+  - skillId: biz.material.row.edit
+    version: 1.0.0
+    group: biz.material
+    inputs: [name]
+  - skillId: biz.asset.list.create
+    version: 1.0.0
+    group: biz.asset
+    inputs: []
+  - skillId: biz.quality.8d.create
+    version: 1.0.0
+    group: biz.quality
+    inputs: []
+  - skillId: biz.finance.invoice.audit
+    version: 1.0.0
+    group: biz.finance
+    inputs: [rowKey]
+  - skillId: biz.portal.open
+    version: 1.0.0
+    group: biz.portal
+    inputs: [path]
+  - skillId: biz.mall.open
+    version: 1.0.0
+    group: biz.mall
+    inputs: [path?]

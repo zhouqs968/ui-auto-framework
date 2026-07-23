@@ -1,18 +1,18 @@
 ---
 name: run-smoke
-description: 运行项目冒烟用例（Playwright @smoke）
+description: Runs Playwright smoke tests tagged @smoke in this project. Use when the user asks to run smoke,冒烟, or npm run smoke.
 ---
 
-# 运行冒烟
-
-在项目根目录执行：
+# Run Smoke
 
 ```bash
 npm run smoke
 ```
 
-如需有头模式：
+Headed:
 
 ```bash
-npm run test:headed -- --grep @smoke
+npm run test:headed -- --grep @smoke --project=chromium
 ```
+
+Expect exit code 0. On failure open `reports/html` or Playwright trace.

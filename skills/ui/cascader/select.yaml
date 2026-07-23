@@ -1,0 +1,6 @@
+skillId: ui.cascader.select
+version: 1.0.0
+description: 按标签选择级联/树形选项（物料分类等）
+status: formal
+source: ith-qd
+impl: src/skills/ith-qd/ui-skills.ts

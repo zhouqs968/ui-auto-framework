@@ -1,0 +1,6 @@
+skillId: ui.search.fillField
+version: 1.0.0
+description: 按标签填写搜索字段
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

@@ -1,0 +1,100 @@
+- elementId: ith.sso.username
+  page: sso.login
+  description: SSO 账号输入框
+  status: formal
+  strategies:
+    - type: text
+      value: 请输入账号
+    - type: css
+      value: input[placeholder="请输入账号"]
+
+- elementId: ith.sso.password
+  page: sso.login
+  description: SSO 密码输入框
+  status: formal
+  strategies:
+    - type: css
+      value: input[placeholder="请输入密码"]
+
+- elementId: ith.sso.submit
+  page: sso.login
+  description: SSO 登录按钮
+  status: formal
+  strategies:
+    - type: role
+      role: button
+      value: 登录
+    - type: css
+      value: .view-login_submit
+
+- elementId: ith.shell.sidebar
+  page: layout
+  description: 侧边栏容器
+  status: formal
+  strategies:
+    - type: css
+      value: .sidebar-container
+
+- elementId: ith.shell.menuSearch
+  page: layout
+  description: 菜单快捷搜索
+  status: formal
+  strategies:
+    - type: css
+      value: "#guide-header-search"
+
+- elementId: ith.shell.hamburger
+  page: layout
+  description: 侧边栏折叠
+  status: formal
+  strategies:
+    - type: css
+      value: "#guide-hamburger-container"
+
+- elementId: ith.shell.tagsView
+  page: layout
+  description: TagsView 容器
+  status: formal
+  strategies:
+    - type: css
+      value: "#tags-view-container"
+
+- elementId: ith.shell.firstMenu
+  page: layout
+  description: 一级菜单切换
+  status: formal
+  strategies:
+    - type: css
+      value: "#guide-frist-menu"
+
+- elementId: ith.table.root
+  page: list
+  description: 可见表格
+  status: formal
+  strategies:
+    - type: css
+      value: .el-table:visible
+
+- elementId: ith.dialog.root
+  page: dialog
+  description: 可见弹窗
+  status: formal
+  strategies:
+    - type: css
+      value: .el-dialog:visible
+
+- elementId: ith.messagebox.root
+  page: dialog
+  description: MessageBox
+  status: formal
+  strategies:
+    - type: css
+      value: .el-message-box:visible
+
+- elementId: ith.toast.root
+  page: toast
+  description: Toast 消息
+  status: formal
+  strategies:
+    - type: css
+      value: .el-message:visible

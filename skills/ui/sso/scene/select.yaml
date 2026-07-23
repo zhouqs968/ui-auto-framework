@@ -1,0 +1,6 @@
+skillId: ui.sso.scene.select
+version: 1.0.0
+description: 选择场景
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

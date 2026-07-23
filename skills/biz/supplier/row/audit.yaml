@@ -1,0 +1,6 @@
+skillId: biz.supplier.row.audit
+version: 1.0.0
+description: 供应商行审核
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

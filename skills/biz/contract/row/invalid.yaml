@@ -1,0 +1,6 @@
+skillId: biz.contract.row.invalid
+version: 1.0.0
+description: 作废合同
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

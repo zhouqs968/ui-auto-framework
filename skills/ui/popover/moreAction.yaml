@@ -1,0 +1,6 @@
+skillId: ui.popover.moreAction
+version: 1.0.0
+description: 行内更多操作
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

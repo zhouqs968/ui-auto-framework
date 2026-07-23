@@ -1,0 +1,6 @@
+skillId: biz.order.row.confirm
+version: 1.0.0
+description: 确认订单
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

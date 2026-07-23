@@ -1,0 +1,6 @@
+skillId: biz.quality.8d.create
+version: 1.0.0
+description: 新增 8D 报告
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

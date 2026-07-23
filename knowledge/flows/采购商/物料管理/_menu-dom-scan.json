@@ -1,0 +1,645 @@
+{
+  "mega": {
+    "columns": [
+      {
+        "name": "物料设置",
+        "items": [
+          {
+            "text": "物料分类",
+            "href": ""
+          },
+          {
+            "text": "物料准入",
+            "href": ""
+          },
+          {
+            "text": "样品申请单列表",
+            "href": ""
+          },
+          {
+            "text": "样品检测单列表",
+            "href": ""
+          },
+          {
+            "text": "分类负责人设置",
+            "href": ""
+          },
+          {
+            "text": "计量单位列表",
+            "href": ""
+          },
+          {
+            "text": "物料负责人设置",
+            "href": ""
+          },
+          {
+            "text": "供货查询",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "物料维护",
+        "items": [
+          {
+            "text": "发布物料",
+            "href": ""
+          },
+          {
+            "text": "物料列表",
+            "href": ""
+          },
+          {
+            "text": "供应商份额管理",
+            "href": ""
+          },
+          {
+            "text": "PCN物料变更",
+            "href": ""
+          },
+          {
+            "text": "图纸发放记录",
+            "href": ""
+          },
+          {
+            "text": "图纸版本管理",
+            "href": ""
+          },
+          {
+            "text": "附件类型",
+            "href": ""
+          },
+          {
+            "text": "附件更新记录",
+            "href": ""
+          },
+          {
+            "text": "物料附件预警",
+            "href": ""
+          },
+          {
+            "text": "检验设置管理记录",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "物料价格",
+        "items": [
+          {
+            "text": "价目表",
+            "href": ""
+          },
+          {
+            "text": "报价记录",
+            "href": ""
+          },
+          {
+            "text": "分配比例维护",
+            "href": ""
+          },
+          {
+            "text": "历史价格",
+            "href": ""
+          },
+          {
+            "text": "价格预警",
+            "href": ""
+          },
+          {
+            "text": "调价工具",
+            "href": ""
+          },
+          {
+            "text": "调价模板",
+            "href": ""
+          },
+          {
+            "text": "原材料价格清单",
+            "href": ""
+          },
+          {
+            "text": "零件调价记录",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "市场价格管理",
+        "items": []
+      },
+      {
+        "name": "市场价格库",
+        "items": [
+          {
+            "text": "市场价格库",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "市场价格分析",
+        "items": [
+          {
+            "text": "市场价格分析",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "APQP管理",
+        "items": [
+          {
+            "text": "PPAP列表",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "APQP列表",
+        "items": [
+          {
+            "text": "APQP列表",
+            "href": ""
+          },
+          {
+            "text": "PPAP列表",
+            "href": ""
+          }
+        ]
+      },
+      {
+        "name": "成本管理",
+        "items": []
+      }
+    ],
+    "plain": [
+      "物料工作台",
+      "物料工作台",
+      "物料设置",
+      "物料分类",
+      "物料准入",
+      "样品申请单列表",
+      "样品检测单列表",
+      "分类负责人设置",
+      "计量单位列表",
+      "物料负责人设置",
+      "供货查询",
+      "物料维护",
+      "发布物料",
+      "物料列表",
+      "供应商份额管理",
+      "PCN物料变更",
+      "图纸发放记录",
+      "图纸版本管理",
+      "附件类型",
+      "附件更新记录",
+      "物料附件预警",
+      "检验设置管理记录",
+      "物料价格",
+      "价目表",
+      "报价记录",
+      "分配比例维护",
+      "历史价格",
+      "价格预警",
+      "调价工具",
+      "调价模板",
+      "原材料价格清单",
+      "零件调价记录",
+      "市场价格管理",
+      "市场价格库",
+      "市场价格分析",
+      "APQP管理",
+      "APQP列表",
+      "PPAP列表",
+      "成本管理",
+      "成本基础数据",
+      "成本测算模板库",
+      "成本测算列表"
+    ],
+    "panelClass": "float-sub-menu",
+    "panelTag": "DIV"
+  },
+  "vuexMaint": {
+    "maint": {
+      "name": "物料维护",
+      "path": "",
+      "children": [
+        {
+          "name": "发布物料",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "物料列表",
+          "path": "",
+          "children": [
+            {
+              "name": "物料详情",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "物料编辑",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "物料关联清单",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "分类采购员设置",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "物料批量审批",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "供应商份额管理",
+          "path": "",
+          "children": [
+            {
+              "name": "添加供应商份额",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "编辑供应商份额",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "查看供应商份额",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "PCN物料变更",
+          "path": "",
+          "children": [
+            {
+              "name": "发起变更",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "变更详细",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "物料变更确认",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "图纸发放记录",
+          "path": "",
+          "children": [
+            {
+              "name": "签收信息",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "图纸版本管理",
+          "path": "",
+          "children": [
+            {
+              "name": "添加图纸",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "附件类型",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "附件更新记录",
+          "path": "",
+          "children": [
+            {
+              "name": "附件更新详细",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "附件更新审核",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "物料附件预警",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "检验设置管理记录",
+          "path": "",
+          "children": [
+            {
+              "name": "设置检验",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "检验设置修改",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "检验设置信息",
+              "path": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "setting": {
+      "name": "物料设置",
+      "path": "",
+      "children": [
+        {
+          "name": "物料分类",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "物料准入",
+          "path": "",
+          "children": [
+            {
+              "name": "准入审批",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "查看物料准入",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "样品申请单列表",
+          "path": "",
+          "children": [
+            {
+              "name": "新增样品申请单",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "编辑样品申请单",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "查看样品申请单",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "确认收货",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "代免费送样",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "代报价送样",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "样品检测单列表",
+          "path": "",
+          "children": [
+            {
+              "name": "创建样品检测单",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "查看样品检测单",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "录入检测结果",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "分类负责人设置",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "计量单位列表",
+          "path": "",
+          "children": [
+            {
+              "name": "添加计量单位",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "修改计量单位",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "物料负责人设置",
+          "path": "",
+          "children": [
+            {
+              "name": "添加物料负责人",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "修改负责人",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "查看物料明细",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "供货查询",
+          "path": "",
+          "children": []
+        }
+      ]
+    },
+    "price": {
+      "name": "物料价格",
+      "path": "",
+      "children": [
+        {
+          "name": "价目表",
+          "path": "",
+          "children": [
+            {
+              "name": "编辑价目表",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "新增价目表",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "价目表详细",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "修改价格详细",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "报价记录",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "分配比例维护",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "历史价格",
+          "path": "",
+          "children": [
+            {
+              "name": "查看历史交易价格",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "查看历史趋势",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "价格预警",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "调价工具",
+          "path": "",
+          "children": []
+        },
+        {
+          "name": "调价模板",
+          "path": "",
+          "children": [
+            {
+              "name": "新增调价模板",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "编辑调价模板",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "调价模板详情",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "原材料价格清单",
+          "path": "",
+          "children": [
+            {
+              "name": "添加原材料价格",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "编辑原材料价格",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "原材料价格详情",
+              "path": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "零件调价记录",
+          "path": "",
+          "children": [
+            {
+              "name": "零件调价记录详情",
+              "path": "",
+              "children": []
+            },
+            {
+              "name": "零件调价记录确认",
+              "path": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "topChildren": [
+      "物料工作台",
+      "物料设置",
+      "物料维护",
+      "物料价格",
+      "市场价格管理",
+      "APQP管理",
+      "成本管理"
+    ]
+  },
+  "url": "http://purchase.ith-test.srmcloud.com/purchaseview/material/manage/classify"
+}

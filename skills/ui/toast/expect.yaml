@@ -1,0 +1,6 @@
+skillId: ui.toast.expect
+version: 1.0.0
+description: 断言 Toast 消息
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

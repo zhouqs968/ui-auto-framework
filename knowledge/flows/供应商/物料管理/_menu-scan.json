@@ -1,0 +1,196 @@
+{
+  "materialish": {
+    "name": "物料管理",
+    "path": "/materials",
+    "children": [
+      {
+        "name": "物料管理",
+        "path": "access",
+        "children": [
+          {
+            "name": "物料列表",
+            "path": "/material/supplier/manage/list",
+            "children": [
+              {
+                "name": "物料详细",
+                "path": "/material/supplier/manage/detail",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "物料准入",
+            "path": "/material/access",
+            "children": [
+              {
+                "name": "新增物料准入",
+                "path": "/material/access/add",
+                "children": []
+              },
+              {
+                "name": "编辑物料准入",
+                "path": "/material/access/edit",
+                "children": []
+              },
+              {
+                "name": "查看物料准入",
+                "path": "/material/access/detail",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "样品申请管理",
+            "path": "/material/supplier/sample/list",
+            "children": [
+              {
+                "name": "查看样品申请单",
+                "path": "/material/supplier/sample/detail",
+                "children": []
+              },
+              {
+                "name": "报价",
+                "path": "/material/supplier/sample/quote",
+                "children": []
+              },
+              {
+                "name": "免费送样",
+                "path": "/material/supplier/sample/send",
+                "children": []
+              },
+              {
+                "name": "查看样品检测结果",
+                "path": "/material/supplier/sample/result",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "PCN物料变更",
+            "path": "/material/supplier/change/list",
+            "children": [
+              {
+                "name": "新增物料变更",
+                "path": "/material/supplier/change/add",
+                "children": []
+              },
+              {
+                "name": "修改物料变更",
+                "path": "/material/supplier/change/edit",
+                "children": []
+              },
+              {
+                "name": "物料变更详细",
+                "path": "/material/supplier/change/detail",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "图纸发放记录",
+            "path": "/material/supplier/manage/blueprint",
+            "children": [
+              {
+                "name": "签收",
+                "path": "/material/supplier/manage/blueprint/sign",
+                "children": []
+              },
+              {
+                "name": "签收信息",
+                "path": "/material/supplier/manage/blueprint/signInfo",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "物料附件申请记录",
+            "path": "/material/supplier/manage/fileUpdateRecord",
+            "children": [
+              {
+                "name": "附件申请详细",
+                "path": "/material/supplier/manage/fileUpdateRecord/detail",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "物料附件预警",
+            "path": "/material/supplier/manage/fileWarning",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "APQP管理",
+        "path": "/advancedProduct",
+        "children": [
+          {
+            "name": "APQP列表",
+            "path": "/worstSupplier/supplier/advancedProduct",
+            "children": [
+              {
+                "name": "上传资料",
+                "path": "/worstSupplier/supplier/advancedProduct/uploadDoc",
+                "children": []
+              },
+              {
+                "name": "APQP详情",
+                "path": "/worstSupplier/supplier/advancedProduct/detail",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "apqp": {
+    "name": "APQP管理",
+    "path": "/advancedProduct",
+    "children": [
+      {
+        "name": "APQP列表",
+        "path": "/worstSupplier/supplier/advancedProduct",
+        "children": [
+          {
+            "name": "上传资料",
+            "path": "/worstSupplier/supplier/advancedProduct/uploadDoc",
+            "children": []
+          },
+          {
+            "name": "APQP详情",
+            "path": "/worstSupplier/supplier/advancedProduct/detail",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "top": [
+    "itonghui",
+    "场景",
+    "供应商评分结果统计表",
+    "热力点击图",
+    "工作台",
+    "系统设置",
+    "价目管理",
+    "物料管理",
+    "采购商管理",
+    "采购需求",
+    "投标管理",
+    "竞价管理",
+    "询比价管理",
+    "内采商城",
+    "合同管理",
+    "订单管理",
+    "财务管理",
+    "质量管理",
+    "竞拍管理",
+    "模具管理",
+    "委外管理",
+    "统计报表",
+    "问题整改记录",
+    "Hidden"
+  ],
+  "url": "http://purchase.ith-test.srmcloud.com/purchaseview/material/supplier/manage/list"
+}

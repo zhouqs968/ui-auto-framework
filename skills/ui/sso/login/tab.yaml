@@ -1,0 +1,6 @@
+skillId: ui.sso.login.tab
+version: 1.0.0
+description: 切换登录页 Tab
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

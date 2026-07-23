@@ -1,0 +1,6 @@
+skillId: ui.pagination.next
+version: 1.0.0
+description: 表格下一页
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

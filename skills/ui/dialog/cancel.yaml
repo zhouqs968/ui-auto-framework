@@ -1,0 +1,6 @@
+skillId: ui.dialog.cancel
+version: 1.0.0
+description: 取消可见弹窗
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

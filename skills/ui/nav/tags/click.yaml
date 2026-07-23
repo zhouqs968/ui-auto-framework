@@ -1,0 +1,6 @@
+skillId: ui.nav.tags.click
+version: 1.0.0
+description: 点击 TagsView 标签
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

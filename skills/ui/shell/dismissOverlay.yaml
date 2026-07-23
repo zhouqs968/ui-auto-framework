@@ -1,0 +1,6 @@
+skillId: ui.shell.dismissOverlay
+version: 1.0.0
+description: 关闭右侧面板/抽屉/遮罩等浮层
+status: formal
+source: ith-qd
+impl: src/skills/ith-qd/ui-skills.ts

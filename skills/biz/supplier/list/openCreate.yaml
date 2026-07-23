@@ -1,0 +1,6 @@
+skillId: biz.supplier.list.openCreate
+version: 1.0.0
+description: 供应商列表打开新增
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

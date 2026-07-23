@@ -1,0 +1,6 @@
+skillId: biz.order.list.create
+version: 1.0.0
+description: 创建采购订单
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

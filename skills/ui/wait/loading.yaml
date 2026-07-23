@@ -1,0 +1,6 @@
+skillId: ui.wait.loading
+version: 1.0.0
+description: 等待 Element loading 消失
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

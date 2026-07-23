@@ -1,0 +1,6 @@
+skillId: ui.search.click
+version: 1.0.0
+description: 点击查询
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

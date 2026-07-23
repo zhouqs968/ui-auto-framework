@@ -1,0 +1,6 @@
+skillId: ui.table.row.clickAction
+version: 1.0.0
+description: 表格行内操作按钮
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

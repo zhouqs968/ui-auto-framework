@@ -1,0 +1,6 @@
+skillId: ui.nav.hamburger.toggle
+version: 1.0.0
+description: 折叠/展开侧边栏
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

@@ -1,0 +1,6 @@
+skillId: ui.form.fillByLabel
+version: 1.0.0
+description: 按标签填写表单
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

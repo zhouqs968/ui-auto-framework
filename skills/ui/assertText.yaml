@@ -1,0 +1,6 @@
+skillId: ui.assertText
+version: 1.0.0
+description: 断言文本
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

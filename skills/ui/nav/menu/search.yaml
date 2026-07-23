@@ -1,0 +1,6 @@
+skillId: ui.nav.menu.search
+version: 1.0.0
+description: 菜单快捷搜索跳转
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

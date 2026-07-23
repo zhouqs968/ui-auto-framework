@@ -1,0 +1,6 @@
+skillId: biz.login
+version: 1.0.0
+description: 默认账号登录
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

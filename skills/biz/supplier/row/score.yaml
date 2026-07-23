@@ -1,0 +1,6 @@
+skillId: biz.supplier.row.score
+version: 1.0.0
+description: 供应商行评分
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

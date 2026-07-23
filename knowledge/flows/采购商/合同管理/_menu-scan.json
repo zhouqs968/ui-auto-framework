@@ -1,0 +1,451 @@
+{
+  "hasStore": true,
+  "storeKeys": [
+    "app",
+    "captcha",
+    "cartInfor",
+    "errorLog",
+    "permission",
+    "settings",
+    "sysParam",
+    "tagsView",
+    "user"
+  ],
+  "contract": {
+    "name": "合同管理",
+    "path": "/contract",
+    "children": [
+      {
+        "name": "合同工作台",
+        "path": "contractwork",
+        "children": [
+          {
+            "name": "合同工作台",
+            "path": "/contract/workload",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "合同设置",
+        "path": "/settings",
+        "children": [
+          {
+            "name": "合同类型",
+            "path": "/contract/purchaser/type",
+            "children": [
+              {
+                "name": "表单设计",
+                "path": "/contract/purchaser/formGenerator",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "合同模板",
+            "path": "/contract/purchaser/template/list",
+            "children": [
+              {
+                "name": "合同模板详情",
+                "path": "/contract/purchaser/template/detail",
+                "children": []
+              },
+              {
+                "name": "添加合同模板",
+                "path": "/contract/purchaser/template/add",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "合同维护",
+        "path": "/protect",
+        "children": [
+          {
+            "name": "合同列表",
+            "path": "/contract/purchaser/manage/list",
+            "children": [
+              {
+                "name": "编辑合同模板",
+                "path": "/contract/purchaser/template/edit",
+                "children": []
+              },
+              {
+                "name": "补充合同",
+                "path": "/contract/purchaser/manage/addsub",
+                "children": []
+              },
+              {
+                "name": "合同详情打印",
+                "path": "/contract/purchaser/manage/printcontractdetail",
+                "children": []
+              },
+              {
+                "name": "合同历史版本",
+                "path": "/contract/purchaser/manage/historyDetail",
+                "children": []
+              },
+              {
+                "name": "添加合同",
+                "path": "/contract/purchaser/manage/add",
+                "children": []
+              },
+              {
+                "name": "合同详情",
+                "path": "/contract/purchaser/manage/detail",
+                "children": []
+              },
+              {
+                "name": "修改合同",
+                "path": "/contract/purchaser/manage/edit",
+                "children": []
+              },
+              {
+                "name": "合同审批",
+                "path": "/contract/purchaser/manage/audit",
+                "children": []
+              },
+              {
+                "name": "续签合同",
+                "path": "/contract/purchaser/manage/renewal",
+                "children": []
+              },
+              {
+                "name": "终止申请",
+                "path": "/contract/purchaser/manage/terminateApplicate",
+                "children": []
+              },
+              {
+                "name": "发起验收",
+                "path": "/contract/purchaser/manage/launchReceipt",
+                "children": []
+              },
+              {
+                "name": "验收详情",
+                "path": "/contract/purchaser/manage/launchReceiptDetail",
+                "children": []
+              },
+              {
+                "name": "合同对比",
+                "path": "/contract/purchaser/manage/comparison",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "合同变更",
+            "path": "/contract/purchaser/change/list",
+            "children": [
+              {
+                "name": "合同变更",
+                "path": "/contract/purchaser/change/add",
+                "children": []
+              },
+              {
+                "name": "合同变更详细",
+                "path": "/contract/purchaser/change/detail",
+                "children": []
+              },
+              {
+                "name": "代供应商确认变更",
+                "path": "/contract/purchaser/change/auditProxy",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "组合同",
+            "path": "/contract/purchaser/group/list",
+            "children": [
+              {
+                "name": "组合",
+                "path": "/contract/purchaser/group/group",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "合同台账列表",
+            "path": "/contract/purchaser/stand",
+            "children": []
+          },
+          {
+            "name": "合同预警",
+            "path": "/contract/purchaser/earlyWarning",
+            "children": []
+          },
+          {
+            "name": "合同终止",
+            "path": "/contract/purchaser/terminationContract",
+            "children": [
+              {
+                "name": "合同终止详情",
+                "path": "/contract/purchaser/terminationContract/detail",
+                "children": []
+              },
+              {
+                "name": "代供应商确认终止",
+                "path": "/contract/purchaser/terminationContract/reviewProxy",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "allTop": [
+    {
+      "name": "",
+      "path": "/redirect",
+      "childCount": 1
+    },
+    {
+      "name": "itonghui",
+      "path": "/",
+      "childCount": 0
+    },
+    {
+      "name": "",
+      "path": "/account",
+      "childCount": 1
+    },
+    {
+      "name": "",
+      "path": "/chat",
+      "childCount": 1
+    },
+    {
+      "name": "场景",
+      "path": "/scene",
+      "childCount": 0
+    },
+    {
+      "name": "供应商评分结果统计表",
+      "path": "/users/mysupplier/score/result/print",
+      "childCount": 0
+    },
+    {
+      "name": "热力点击图",
+      "path": "/preview",
+      "childCount": 0
+    },
+    {
+      "name": "",
+      "path": "/view",
+      "childCount": 12
+    },
+    {
+      "name": "",
+      "path": "/view/mall",
+      "childCount": 6
+    },
+    {
+      "name": "",
+      "path": "/math",
+      "childCount": 6
+    },
+    {
+      "name": "工作台",
+      "path": "/workbench",
+      "childCount": 5
+    },
+    {
+      "name": "Ai报表",
+      "path": "/aireport",
+      "childCount": 1
+    },
+    {
+      "name": "废弃路由",
+      "path": "all",
+      "childCount": 17
+    },
+    {
+      "name": "系统设置",
+      "path": "/systemSetting",
+      "childCount": 10
+    },
+    {
+      "name": "物料管理",
+      "path": "/material",
+      "childCount": 7
+    },
+    {
+      "name": "供应商管理",
+      "path": "/users",
+      "childCount": 9
+    },
+    {
+      "name": "采购需求",
+      "path": "/purchaseManage",
+      "childCount": 4
+    },
+    {
+      "name": "招标管理",
+      "path": "/bidding",
+      "childCount": 6
+    },
+    {
+      "name": "电子竞价",
+      "path": "/auction",
+      "childCount": 3
+    },
+    {
+      "name": "询比价管理",
+      "path": "/inquiryPrice",
+      "childCount": 3
+    },
+    {
+      "name": "内采商城",
+      "path": "/products",
+      "childCount": 3
+    },
+    {
+      "name": "合同管理",
+      "path": "/contract",
+      "childCount": 3
+    },
+    {
+      "name": "订单管理",
+      "path": "/orders",
+      "childCount": 6
+    },
+    {
+      "name": "仓储管理",
+      "path": "/storage",
+      "childCount": 6
+    },
+    {
+      "name": "财务管理",
+      "path": "/finance",
+      "childCount": 6
+    },
+    {
+      "name": "资产管理",
+      "path": "/assets",
+      "childCount": 3
+    },
+    {
+      "name": "质量管理",
+      "path": "/quality",
+      "childCount": 5
+    },
+    {
+      "name": "电子竞拍",
+      "path": "/auctionOnline",
+      "childCount": 3
+    },
+    {
+      "name": "统计报表",
+      "path": "/statistics",
+      "childCount": 1
+    },
+    {
+      "name": "项目管理",
+      "path": "/projectManagements",
+      "childCount": 1
+    },
+    {
+      "name": "模具管理",
+      "path": "/mould",
+      "childCount": 2
+    },
+    {
+      "name": "委外管理",
+      "path": "/outSource",
+      "childCount": 6
+    },
+    {
+      "name": "AI",
+      "path": "/ai",
+      "childCount": 1
+    },
+    {
+      "name": "Hidden",
+      "path": "/hidden",
+      "childCount": 46
+    }
+  ],
+  "float": [
+    {
+      "cls": "float-menu-item is-active",
+      "text": "合同工作台合同工作台合同设置合同类型合同模板合同维护合同列表合同变更组合同合同台账列表合同预警合同终止合同管理"
+    },
+    {
+      "cls": "el-popover el-popper float-menu-item__popover",
+      "text": "合同工作台合同工作台合同设置合同类型合同模板合同维护合同列表合同变更组合同合同台账列表合同预警合同终止"
+    },
+    {
+      "cls": "float-sub-menu",
+      "text": "合同工作台合同工作台合同设置合同类型合同模板合同维护合同列表合同变更组合同合同台账列表合同预警合同终止"
+    },
+    {
+      "cls": "float-sub-menu__ul",
+      "text": "合同工作台合同工作台"
+    },
+    {
+      "cls": "float-sub-menu__title",
+      "text": "合同工作台"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同工作台"
+    },
+    {
+      "cls": "float-sub-menu__ul",
+      "text": "合同设置合同类型合同模板"
+    },
+    {
+      "cls": "float-sub-menu__title",
+      "text": "合同设置"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同类型"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同模板"
+    },
+    {
+      "cls": "float-sub-menu__ul",
+      "text": "合同维护合同列表合同变更组合同合同台账列表合同预警合同终止"
+    },
+    {
+      "cls": "float-sub-menu__title",
+      "text": "合同维护"
+    },
+    {
+      "cls": "float-sub-menu__li router-link-exact-active router-link-active",
+      "text": "合同列表"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同变更"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "组合同"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同台账列表"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同预警"
+    },
+    {
+      "cls": "float-sub-menu__li",
+      "text": "合同终止"
+    },
+    {
+      "cls": "float-menu-item__a el-popover__reference",
+      "text": "合同管理"
+    }
+  ],
+  "firstMenus": [],
+  "url": "http://purchase.ith-test.srmcloud.com/purchaseview/contract/purchaser/manage/list"
+}

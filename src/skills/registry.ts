@@ -1,6 +1,8 @@
 import { LoginBiz } from '../business/loginBiz';
 import { LocatorRepo } from '../knowledge/locator-repo';
 import type { SkillDefinition } from './types';
+import { ithBizSkills } from './ith-qd/biz-skills';
+import { ithUiSkills } from './ith-qd/ui-skills';
 
 export const uiClick: SkillDefinition = {
   skillId: 'ui.click',
@@ -61,9 +63,16 @@ export const bizLogin: SkillDefinition = {
   },
 };
 
-export const skillRegistry = new Map<string, SkillDefinition>([
-  [uiClick.skillId, uiClick],
-  [uiFill.skillId, uiFill],
-  [uiAssertText.skillId, uiAssertText],
-  [bizLogin.skillId, bizLogin],
-]);
+const baseSkills: SkillDefinition[] = [uiClick, uiFill, uiAssertText, bizLogin];
+
+export const skillRegistry = new Map<string, SkillDefinition>(
+  [...baseSkills, ...ithUiSkills, ...ithBizSkills].map((skill) => [skill.skillId, skill]),
+);
+
+export function listSkills(): Array<{ skillId: string; version: string; description: string }> {
+  return [...skillRegistry.values()].map(({ skillId, version, description }) => ({
+    skillId,
+    version,
+    description,
+  }));
+}

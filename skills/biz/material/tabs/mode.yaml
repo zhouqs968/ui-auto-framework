@@ -1,0 +1,6 @@
+skillId: biz.material.tabs.mode
+version: 1.0.0
+description: 切换正式/临时物料 Tab
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

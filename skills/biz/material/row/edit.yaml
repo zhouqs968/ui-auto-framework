@@ -1,0 +1,6 @@
+skillId: biz.material.row.edit
+version: 1.0.0
+description: 编辑物料
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

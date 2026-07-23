@@ -31,7 +31,7 @@ export class LocatorRepo {
       case 'xpath':
         return this.page.locator(`xpath=${strategy.value}`);
       case 'text':
-        return this.page.getByText(strategy.value);
+        return this.page.getByPlaceholder(strategy.value).or(this.page.getByText(strategy.value));
       default:
         throw new Error(`不支持的定位类型：${strategy.type}`);
     }

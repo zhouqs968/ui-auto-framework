@@ -1,0 +1,6 @@
+skillId: ui.fill
+version: 1.0.0
+description: 输入文本
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts

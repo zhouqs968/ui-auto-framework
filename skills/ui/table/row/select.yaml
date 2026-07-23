@@ -1,0 +1,6 @@
+skillId: ui.table.row.select
+version: 1.0.0
+description: 勾选表格行
+status: formal
+source: ith-qd
+impl: src/skills/registry.ts
